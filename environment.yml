@@ -1,0 +1,11 @@
+name: nnbdl
+channels:
+  - https://repo.anaconda.com/pkgs/main/
+  - https://repo.anaconda.com/pkgs/r/
+  - https://repo.anaconda.com/pkgs/msys2/
+  - defaults
+dependencies:
+  - numpy=2.5
+  - python=3.14
+  - pandas=3.1
+prefix: C:\Users\Shashank\anaconda3\envs\nnbdl

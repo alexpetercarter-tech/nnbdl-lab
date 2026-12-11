@@ -1,0 +1,7 @@
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+# Secrets and local settings
+.env
+# Downloaded datasets stay outside Git
+data/
