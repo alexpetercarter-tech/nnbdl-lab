@@ -1,0 +1,15 @@
+{
+  "session2_sweep_best": 0.8687,
+  "models": [
+    {
+      "model": "Session 2 FNN, plain",
+      "test_loss": 0.505,
+      "test_accuracy": 0.8762
+    },
+    {
+      "model": "Stable training recipe",
+      "test_loss": 0.3365,
+      "test_accuracy": 0.883
+    }
+  ]
+}
