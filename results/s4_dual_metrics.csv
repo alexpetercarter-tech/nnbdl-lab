@@ -1,0 +1,3 @@
+stack,epochs,test_loss,test_accuracy,train_seconds
+Keras,17,0.3365,0.8809,84.9
+PyTorch,27,0.3449,0.8812,174.5
