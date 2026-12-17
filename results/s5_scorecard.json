@@ -1,0 +1,43 @@
+{
+  "baseline": "results/s4_keras_best.keras",
+  "baseline_test_acc": 0.8809,
+  "budget": {
+    "max_gzip_kb": 64,
+    "max_acc_drop": 0.01
+  },
+  "variants": [
+    {
+      "variant": "baseline_fp32",
+      "KB": 429.4,
+      "gzip_KB": 397.4,
+      "test_acc": 0.8809,
+      "acc_drop": 0.0,
+      "ms": 0.067
+    },
+    {
+      "variant": "baseline_dynamic",
+      "KB": 113.7,
+      "gzip_KB": 100.6,
+      "test_acc": 0.8809,
+      "acc_drop": 0.0,
+      "ms": 0.038
+    },
+    {
+      "variant": "baseline_int8",
+      "KB": 114.5,
+      "gzip_KB": 99.4,
+      "test_acc": 0.8798,
+      "acc_drop": 0.0011,
+      "ms": 0.039
+    },
+    {
+      "variant": "pruned_int8",
+      "KB": 114.5,
+      "gzip_KB": 39.1,
+      "test_acc": 0.8719,
+      "acc_drop": 0.009,
+      "ms": 0.039
+    }
+  ],
+  "selected": "pruned_int8"
+}
